@@ -48,7 +48,7 @@ header {
 
 .image-box img {
     width: 100%;
-    display: block;
+    display: flexbox;
     height: auto;
 }
 

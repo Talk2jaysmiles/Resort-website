@@ -251,6 +251,8 @@ header .navbar {
     color: var(--white-color);
     background: var(--dark-color);
     padding: 50px 0 100px;
+    display: grid;
+    grid-template-columns: repeat(1.1fr);
 }
 
 .menu-section menu-list {
@@ -353,6 +355,8 @@ header .navbar {
 /* Gallery section */
 .gallery-section {
     padding: 50px 0 100px;
+    display: grid;
+    grid-template-columns: repeat(1.1fr);
 }
 
 .gallery-section .gallery-list {
