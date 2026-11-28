@@ -75,8 +75,6 @@ HERO SECTION
     justify-content: center;
     color: whitesmoke;
     background-image:
-        /* linear-gradient(rgba(5, 0, 0, 0.85), */
-           /* rgba(0, 0, 0, 0.65)) */
         url("/images/hero\ image\ section.jpg");
     background-size: cover;
     background-position: center;
@@ -95,7 +93,7 @@ HERO SECTION
 .hero h1 {
     line-height: 1.1;
     margin-bottom: 35px;
-    font-size: clamp(40px 7vm 80px);
+    font-size: clamp(40px, 7vm, 80px);
 }
 
 .hero-button {
@@ -147,25 +145,26 @@ section {
 
 .section-title h2 {
     line-height: 1.2;
-    font-size: clamp(30px 5vw 50px);
+    font-size: clamp(30px, 5vw, 50px);
 
 }
 
 .room {
-    background-color: #2d2704;
+    background-color: whitesmoke;
 }
 
 .room-container {
     max-width: 100%;
     display: flex;
-    /* grid-template-columns: repeat(1, 1fr); */
     gap: 30px;
+    grid-template-columns: repeat(1, 1fr);
+    transition: transform 0.6s;
 }
 
 .room-card {
     background-color: white;
-    transition: 0.3s;
     overflow: hidden;
+    transition: 0.3s;
 }
 
 .room-card:hover {
@@ -175,9 +174,11 @@ section {
 .room-card img {
     width: 100%;
     height: 250px;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16/9;
     object-fit: cover;
+
 }
+
 
 .room-content {
     padding: 10px;
@@ -292,7 +293,8 @@ section {
 }
 
 .reservation-content .small-title {
-    color: #c99d5b;
+    color: #eae6e0;
+    font-weight: bolder;
 }
 
 .reservation-content h2 {
@@ -374,8 +376,6 @@ img {
     display: flex;
     gap: 50px;
 }
-
-.
 
 
 .cta {
@@ -573,5 +573,105 @@ footer {
     .gallery-container {
         grid-template-columns: 1fr;
     }
+
+
+/* ROOMS IMAGE SLIDER */
+
+.rooms-slider {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 55px;
+    overflow: hidden;
+}
+
+.rooms-container {
+    display: flex;
+    width: 100%;
+    gap: 0;
+    transition: transform 0.6s ease-in-out;
+}
+
+.rooms-card {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Room images */
+
+.rooms-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Slider arrows */
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #173c35;
+    color: white;
+
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.prev-btn {
+    left: 5px;
+}
+
+.next-btn {
+    right: 5px;
+}
+
+.slider-btn:hover {
+    background-color: #c49a55;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    .rooms-slider {
+        padding: 0 40px;
+    }
+
+    .rooms-card img {
+        height: 300px;
+    }
+
+    .slider-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .rooms-slider {
+        padding: 0 35px;
+    }
+
+    .rooms-card img {
+        height: 220px;
+    }
+
+}
+
 
 }

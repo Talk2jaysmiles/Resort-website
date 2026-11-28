@@ -12,10 +12,15 @@
 <body>
     <header class="header">
         <div class="logo">
-            <a href="#">RESORT</a>
+            <a href="#home">RESORT</a>
         </div>
 
-        <nav class="navbar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="navbar">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="navbar" id="navbar">
             <a href="#home">HOME</a>
             <a href="#rooms">ROOMS</a>
             <a href="#prices">PRICES</a>
@@ -24,22 +29,19 @@
     </header>
 
     <!--- Hero section-->
-    <section class="hero" id="Home">
-        <div class="herp-content">
-            <p class="small-title">
-                SEE THE UNMATCHED BEAUTY
-            </p>
-            <h1>
-                Family Safari Vacation To The Home Of The Gods
-            </h1>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p>SEE THE UNMATCHED BEAUTY</p>
+            <h1>Family Vacation To The Home Of The Gods.</h1>
             <div class="hero-buttons">
-                <a href="#rooms" class="btn">
-                    SEE LOCATIONS
+                <a href="rooms" class="btn">
+                    SEE LOCATION
                 </a>
                 <a href="#contact" class="btn btn-outline">
                     EXPLORE
                 </a>
             </div>
+
         </div>
     </section>
 
@@ -128,95 +130,110 @@
         <section class="rooms-section" id="rooms">
             <div class="section-heading">
                 <span>WELCOME TO OUR RESORT</span>
-                <h2>See Our Free Rooms</h2>
+                <h2>See Our Beautiful Rooms</h2>
                 <p>Choose from our beautiful collection of rooms designed to
                     give you comfort and relaxation.</p>
             </div>
 
-            <div class="rooms-container">
-                <div class="rooms-card">
-                    <img src="/images/rooms2.jpg" alt="Single Floor House">
-                    <div class="rooms-info">
-                        <h3>Single Floor House</h3>
-                        <ul>
-                            <li>2 Rooms</li>
-                            <li>AC Included</li>
-                            <li>200 sq ft</li>
-                            <li>2 Bathrooms</li>
-                        </ul>
-                        <button class="book-btn" data-room="Single Floor Apartment">Book Now</button>
-                    </div>
-                </div>
+            <div class="rooms-slider" id="roomsSlider">
+                <button class="slider-btn prev-btn" id="prevRoom" aria-label="previous room">
+                    &#10094;
+                </button>
 
-                <div class="rooms-card">
-                    <img src="/images/rooms1.jpg" alt="Two Rooms Apartment">
-                    <div class="rooms-info">
-                        <h3>Two Rooms Apartment</h3>
-                        <ul>
-                            <li>2 Rooms</li>
-                            <li>AC Included</li>
-                            <li>400 sq ft</li>
-                            <li>2 Bathrooms</li>
-                        </ul>
-                        <button class="book-btn" data-room="Two Rooms Apartment">Book Now</button>
-                    </div>
-                </div>
+                <div class="rooms-viewport">
+                    <div class="rooms-container" id="roomsTrack">
+                        <div class="rooms-card">
+                            <img src="/images/rooms2.jpg" alt="Single Floor House">
+                            <div class="rooms-info">
+                                <h3>Single Floor House</h3>
+                                <ul>
+                                    <li>2 Rooms</li>
+                                    <li>AC Included</li>
+                                    <li>200 sq ft</li>
+                                    <li>2 Bathrooms</li>
+                                </ul>
+                                <button class="book-btn" data-room="Single Floor Apartment">Book Now</button>
+                            </div>
+                        </div>
 
-                <div class="rooms-card">
-                    <img src="/images/retro-room.webp" alt="Retro style House">
-                    <div class="rooms-info">
-                        <h3>Retro style House</h3>
-                        <ul>
-                            <li>3 Rooms</li>
-                            <li>AC Included</li>
-                            <li>400 sq ft</li>
-                            <li>3 Bathrooms</li>
-                        </ul>
-                        <button class="book-btn" data-room="Retro style House">Book Now</button>
-                    </div>
-                </div>
+                        <div class="rooms-card">
+                            <img src="/images/2bedroom apartment.jpg" alt="Two Rooms Apartment">
+                            <div class="rooms-info">
+                                <h3>Two Rooms Apartment</h3>
+                                <ul>
+                                    <li>2 Rooms</li>
+                                    <li>AC Included</li>
+                                    <li>400 sq ft</li>
+                                    <li>2 Bathrooms</li>
+                                </ul>
+                                <button class="book-btn" data-room="Two Rooms Apartment">Book Now</button>
+                            </div>
+                        </div>
 
-                <div class="rooms-card">
-                    <img src="/images/single room.jpg" alt="Single room Apartment">
-                    <div class="rooms-info">
-                        <h3>Single room Apartment</h3>
-                        <ul>
-                            <li>1 Room</li>
-                            <li>AC Included</li>
-                            <li>300 sq ft</li>
-                            <li>1 Bathroom</li>
-                        </ul>
-                        <button class="book-btn" data-room="Single Room Apartment">Book Now</button>
-                    </div>
-                </div>
+                        <div class="rooms-card">
+                            <img src="/images/retro-room.webp" alt="Retro style House">
+                            <div class="rooms-info">
+                                <h3>Retro style House</h3>
+                                <ul>
+                                    <li>3 Rooms</li>
+                                    <li>AC Included</li>
+                                    <li>400 sq ft</li>
+                                    <li>3 Bathrooms</li>
+                                </ul>
+                                <button class="book-btn" data-room="Retro style House">Book Now</button>
+                            </div>
+                        </div>
 
-                <div class="rooms-card">
-                    <img src="/images/floor house.jpg" alt="Two Floor House">
-                    <div class="rooms-info">
-                        <h3>Two floor House</h3>
-                        <ul>
-                            <li>5 Rooms</li>
-                            <li>AC Included</li>
-                            <li>1000 sq ft</li>
-                            <li>2 Bathrooms</li>
-                        </ul>
-                        <button class="book-btn" data-room="Two floor House">Book Now</button>
-                    </div>
-                </div>
+                        <div class="rooms-card">
+                            <img src="/images/oneroom.jpg" alt="Single room Apartment">
+                            <div class="rooms-info">
+                                <h3>Single room Apartment</h3>
+                                <ul>
+                                    <li>1 Room</li>
+                                    <li>AC Included</li>
+                                    <li>300 sq ft</li>
+                                    <li>1 Bathroom</li>
+                                </ul>
+                                <button class="book-btn" data-room="Single Room Apartment">Book Now</button>
+                            </div>
+                        </div>
 
-                <div class="rooms-card">
-                    <img src="/images/minimalist.jpg" alt="Minimalist Style Apartment">
-                    <div class="rooms-info">
-                        <h3>Minimalist Style Apartment</h3>
-                        <ul>
-                            <li>2 Rooms</li>
-                            <li>AC Included</li>
-                            <li>200 sq ft</li>
-                            <li>2 Bathrooms</li>
-                        </ul>
-                        <button class="book-btn" data-room="Minimalist Style Apartment">Book Now</button>
+                        <div class="rooms-card">
+                            <img src="/images/floor house.jpg" alt="Two Floor House">
+                            <div class="rooms-info">
+                                <h3>Two floor House</h3>
+                                <ul>
+                                    <li>5 Rooms</li>
+                                    <li>AC Included</li>
+                                    <li>1000 sq ft</li>
+                                    <li>2 Bathrooms</li>
+                                </ul>
+                                <button class="book-btn" data-room="Two floor House">Book Now</button>
+                            </div>
+                        </div>
+
+                        <div class="rooms-card">
+                            <img src="/images/minimalist.jpg" alt="Minimalist Style Apartment">
+                            <div class="rooms-info">
+                                <h3>Minimalist Style Apartment</h3>
+                                <ul>
+                                    <li>2 Rooms</li>
+                                    <li>AC Included</li>
+                                    <li>200 sq ft</li>
+                                    <li>2 Bathrooms</li>
+                                </ul>
+                                <button class="book-btn" data-room="Minimalist Style Apartment">Book Now</button>">
+                            </div>
+                        </div>
                     </div>
                 </div>
+                <button class="slider-btn next-btn"
+                  id="nextRoom"
+                  aria-label="Next-room">
+                  &#10095;
+                </button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
 
         </section>
         </div>
@@ -234,11 +251,11 @@
                     MAKE A RESERVATION
                 </p>
                 <h2>
-                    Experience The Beauty Of Our Resort
+                    Experience The Beauty Of Our Resort.
                 </h2>
                 <P>
                     Enjoy a peaceful vacation with beautiful
-                    rooms, delicious food and amazing locations.
+                    rooms, deliciou s food and amazing locations.
                     Our resort is designed to make your stay
                     comfortable and memorable.
                 </P>
@@ -324,9 +341,10 @@
                         Relax and peaceful and beautiful enviroment.
                     </p>
                 </div>
+            </div>
         </section>
 
-        <section class="pricing-section" id="packages">
+        <section class="pricing-section" id="prices">
             <div class="section-heading">
                 <p class="small-title">SPECIAL OFFERS</p>
                 <h2>Choose Your Plan</h2>
@@ -417,6 +435,8 @@
                     <h3>Jessica Jay</h3>
                     <p>Customer consultant</p>
                 </div>
+            </div>
+
         </section>
 
         <section class="cta">
@@ -432,7 +452,7 @@
                     Come and experience comfort,
                     relaxation and adventure.
                 </p>
-                <a href="contact" class="btn">
+                <a href="#contact" class="btn">
                     GET STARTED NOW
                 </a>
             </div>
@@ -501,7 +521,7 @@
             </div>
         </section>
 
-        <footer">
+        <footer>
 
             <div class="footer-logo">
                 RESORT
@@ -514,6 +534,39 @@
 
             <script src="/js/resort.js"></script>
 
+           <div class="booking-modal" id="booking-modal">
+
+    <div class="modal-content">
+
+        <button type="button" id="close-modal" class="close-modal"
+                aria-label="Close booking form">
+            &times;
+        </button>
+
+        <h2>Book Your Room</h2>
+
+        <form id="booking-form">
+
+            <label for="guest-name">Your Name</label>
+            <input type="text" id="guest-name" required>
+
+            <label for="room-name">Selected Room</label>
+            <input type="text" id="room-name" readonly>
+
+            <label for="guest-email">Email Address</label>
+            <input type="email" id="guest-email" required>
+
+            <label for="check-in">Check-in Date</label>
+            <input type="date" id="check-in" required>
+
+            <button type="submit" class="btn">Submit Booking</button>
+
+        </form>
+
+        <p id="booking-message" aria-live="polite"></p>
+
+    </div>
+</div> 
 </body>
 
 </html>
